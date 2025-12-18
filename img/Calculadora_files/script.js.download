@@ -1,0 +1,25 @@
+
+function antigo() {
+//vamos declarar as variaveis ( espaçosna memoria)
+let num1;
+let ope;
+let num2;
+
+//alimentar as variaveis com os valores vindo do usuario
+num1= parseInt(prompt("digite o primeiro numero: "));
+ope= prompt("digite a operaçao(+, -, *, /): ");
+num2= parseInt(prompt ("digite o primeiro numero: "));
+
+//agora faremos dizemos ao computador o que fazer com esse valores
+if(ope=="+") {
+    alert(num1 + num2);
+} else if(ope=="-") {
+    alert(num1 + num2);
+} else if(ope=="*") {
+    alert(num1 + num2);
+} else if(ope=="/") {
+    alert(num1 + num2);
+} else{
+    alert("operaçao inválida !")
+}
+}
